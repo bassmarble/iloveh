@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>happy valentine's day babyy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url('image.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            position: relative;
+        }
+
+        /* subtle overlay to soften bg, but not too much */
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.15);
+            z-index: 0;
+        }
+
+        /* blurry box in the middle — slightly rounded corners, frosted glass */
+        .blurry-box {
+            position: relative;
+            z-index: 10;
+            max-width: 700px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-radius: 32px;  /* slightly rounded */
+            padding: 3rem 2.5rem;
+            box-shadow: 0 30px 50px -15px rgba(0, 0, 0, 0.4),
+                        0 0 0 1px rgba(255, 255, 255, 0.2) inset;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: white;
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        /* text styling */
+        .greeting {
+            font-size: clamp(2.2rem, 8vw, 3.5rem);
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .message {
+            font-size: clamp(1.3rem, 5vw, 1.9rem);
+            font-weight: 300;
+            margin: 1.2rem 0 1.5rem;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            line-height: 1.5;
+            opacity: 0.95;
+        }
+
+        .song-line {
+            font-size: clamp(1.2rem, 4vw, 1.6rem);
+            font-weight: 300;
+            margin: 1.8rem 0 2.2rem;
+            font-style: italic;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+            background: rgba(0, 0, 0, 0.2);
+            display: inline-block;
+            padding: 0.5rem 1.8rem;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        /* spotify button */
+        .spotify-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: #1DB954;  /* spotify green */
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.6rem;
+            font-weight: 500;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.3) inset;
+            transition: all 0.2s ease;
+            margin-top: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            text-decoration: none;
+            line-height: 1;
+        }
+
+        .spotify-btn:hover {
+            background: #1ed760;
+            transform: scale(1.02) translateY(-2px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .spotify-btn:active {
+            transform: scale(0.98);
+        }
+
+        .spotify-btn svg {
+            width: 28px;
+            height: 28px;
+            fill: currentColor;
+        }
+
+        /* small hearts for charm */
+        .hearts {
+            margin-top: 2rem;
+            font-size: 1.8rem;
+            letter-spacing: 8px;
+            opacity: 0.6;
+        }
+
+        /* responsive */
+        @media (max-width: 500px) {
+            .blurry-box {
+                padding: 2rem 1.5rem;
+            }
+            .spotify-btn {
+                padding: 0.8rem 1.8rem;
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="blurry-box">
+        <!-- main message exactly as you wrote -->
+        <div class="greeting">
+            Happy valentines day babyy
+        </div>
+        <div class="message">
+            I love you so much <br> 
+            We are gonna have lots of fun when you (finally) come to Dubai<br>Cant wait to meet you babe<br>
+            
+        </div>
+        <div class="song-line">
+             here's a song that reminds me of you (MWAHH)
+        </div>
+
+        <!-- spotify button – opens Ivy by Frank Ocean -->
+        <a href="https://open.spotify.com/track/2ZWlPOoWh0626oTaHrnl2a?si=6d54a8be7f4c4629" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="spotify-btn">
+            <svg viewBox="0 0 24 24">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.42 1.56-.3.421-1.02.6-1.56.3z"/>
+            </svg>
+            play on spotify
+        </a>
+
+
+    </div>
+</body>
+</html>
